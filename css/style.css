@@ -1,0 +1,234 @@
+/* Color Palette */
+*{
+  margin: 0 ;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --light: #A7EBF2;
+  --medium: #54ACBF;
+  --dark: #26658C;
+  --darker: #023859;
+  --deep: #011C40;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+main {
+  flex: 1;
+}
+
+body , html {
+  height: 100%;
+  margin: 0;
+}
+body{ 
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+
+  color: #023859;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--darker);
+  padding: 1rem;
+}
+
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--light);
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+.nav-links a {
+  color: var(--light);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: var(--medium);
+}
+
+
+/* --section */
+
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top : 1rem;
+}
+
+table th, table td {
+  border: 1px solid var(--dark);
+  padding: 0.75rem;
+  text-align: left;
+}
+
+table th {         
+  background: var(--medium);
+  color: var(--deep);
+}
+
+/* 3shan ykon monaseb ll  mobile */
+
+.table-container{
+  width: 100%;
+  overflow-x: auto;  /* ll ofky */
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse; 
+}
+
+table th, table td {
+  padding: 0.75rem;
+  text-align: left;
+  border: 1px solid #ccc;
+  word-wrap: break-word;    /* msh wathek feha awi mn ai */
+
+}
+@media (max-width: 600px) {
+  table{
+    font-size: 0.9rem;}
+  }
+
+@media (max-width: 500px) {  /* a3t8d mmkn tt3ml 400px , hgrb el 2l etnen */
+  table{
+    font-size: 0.8rem;}
+  }  
+  table th, table td {
+    padding: 0.5rem;  /* msafat a2l */
+  }
+/* Form */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 400px;
+  
+  margin: 2rem auto;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.2); 
+  backdrop-filter: blur(10px);
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+form label {
+    font-weight: bold;
+    color: #011C40;
+}
+
+form input, form textarea {
+    padding: 0.5rem;
+    border: 1px solid #26658C;
+    border-radius: 5px;
+    round : rgba(255, 255, 255, 0.6);
+}
+
+form button {
+    padding: 0.75rem;
+    border-radius: 5px;
+    background: #54ACBF;
+    color: #011C40;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+form button:hover {
+    background: #26658C;
+    color: #A7EBF2;
+}
+
+
+  section h1 {
+    text-align: center;
+    margin-bottom: 1rem;
+    color : #023859;
+  }
+
+.add-course-section {
+  background: url('image.png') no-repeat center center/cover;
+  min-height: 100vh;
+ 
+  
+  padding: 4rem 0;
+} 
+
+footer {
+  text-align: left;
+  color: #011C40;    
+  bottom: 0;           
+  left: 0;             
+  width: 100%;          
+  padding: 0.5rem 1rem; 
+  background: transparent; 
+}
+
+footer p {
+  font-size: 0.9rem;     
+  color: #011C40;       
+  text-align: left;      
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+ 
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.social-links a {
+  color: #2c2f38;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease , color 0.3s ease;
+}
+
+.social-links a:hover {
+  color: #ab2339;
+  transform: scale(1.2);
+}
+
+.home-section{
+  text-align: center; 
+  margin-top: 3rem;
+}
+
+
+.home-section h1 {
+  font-size: 3rem;    
+  color: #023859;
+  margin-bottom: .2rem;
+}
+
+.home-section .site-description {
+  font-size: 1.2rem; 
+  color: #26658C;
+  max-width: 600px;  
+  margin: 0 auto;   
+  line-height: 1.6;   
+}
